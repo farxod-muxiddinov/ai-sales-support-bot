@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1600px; height: 1200px; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: #0b1220; color: #e6edf7;
+       display: grid; grid-template-columns: 520px 1fr; }
+.side { padding: 90px 60px 80px 90px; display: flex; flex-direction: column; gap: 28px;
+        background: radial-gradient(700px 600px at 0% 0%, #1d4ed8 0%, transparent 70%); }
+.tag { align-self: flex-start; font-size: 22px; letter-spacing: .08em; text-transform: uppercase; color: #7dd3fc;
+       border: 2px solid #38bdf8; border-radius: 30px; padding: 8px 20px; }
+.side h1 { font-size: 62px; line-height: 1.05; font-weight: 800; }
+.side h1 span { color: #38bdf8; }
+.side p { font-size: 28px; line-height: 1.4; color: #b6c4da; }
+.side ul { list-style: none; display: flex; flex-direction: column; gap: 16px; margin-top: 10px; }
+.side li { font-size: 26px; color: #dbe7f7; }
+.side .note { margin-top: auto; font-size: 20px; color: #7d8ca5; }
+.phone { margin: 60px 80px 60px 20px; border-radius: 36px; overflow: hidden; display: flex; flex-direction: column;
+         background: #e6ebee url() ; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.bar { background: #517da2; color: #fff; padding: 22px 30px; display: flex; align-items: center; gap: 18px; }
+.ava { width: 58px; height: 58px; border-radius: 50%; background: #38bdf8; display: grid; place-items: center;
+       font-size: 30px; font-weight: 700; color: #0b1220; }
+.bar b { font-size: 26px; display: block; } .bar small { font-size: 19px; opacity: .85; }
+.chat { flex: 1; padding: 26px 28px; display: flex; flex-direction: column; gap: 14px; justify-content: flex-end;
+        background: #cfd9df; overflow: hidden; }
+.msg { max-width: 80%; padding: 14px 20px; border-radius: 20px; font-size: var(--fs, 22px); line-height: 1.38;
+       white-space: pre-wrap; color: #111; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.in { align-self: flex-start; background: #fff; border-bottom-left-radius: 6px; }
+.out { align-self: flex-end; background: #effdde; border-bottom-right-radius: 6px; }
+.admin { align-self: flex-start; background: #fff7e6; border-left: 5px solid #f59e0b; }
+.kb { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 20px 20px; background: #f1f4f6; }
+.kb span { flex: 1 1 40%; text-align: center; background: #fff; border-radius: 12px; padding: 12px; font-size: 20px;
+           color: #2b5278; box-shadow: 0 1px 1px rgba(0,0,0,.1); }
+</style></head>
+<body style="--fs:25px">
+<div class="side">
+  <div class="tag">Telegram · AI bot</div>
+  <h1>Answers from<br><span>your own data</span></h1>
+  <p>Prices, services and policies come only from the business&#x27;s knowledge base.</p>
+  <ul><li>✔ No invented prices or free slots</li><li>✔ Honest when it doesn&#x27;t know</li><li>✔ Points customers to booking</li></ul>
+  <div class="note">Real conversation with the demo bot (fictional clinic). Customer username hidden.</div>
+</div>
+<div class="phone">
+  <div class="bar"><div class="ava">L</div><div><b>Lumo Dental · AI assistant</b><small>English</small></div></div>
+  <div class="chat"><div class="msg out">Hi! How much does teeth whitening cost, and is it painful?</div>
+<div class="msg in">Hi! In-clinic teeth whitening (1 session) costs 1,500,000 UZS. Most of our procedures are painless, since we use modern local anesthesia.
+
+For a price tailored to your case, tap &quot;📝 Book a visit&quot; so the administrator can contact you.</div>
+<div class="msg out">Can I come tomorrow at 3 pm?</div>
+<div class="msg in">I&#x27;m not able to book appointments or see the schedule, so I can&#x27;t confirm tomorrow at 3 pm. Please tap &quot;📝 Book a visit&quot; and the administrator will contact you to confirm a time. For urgent pain, we can usually see patients the same day, so you can also call us at +998 90 000 00 00.</div></div>
+  <div class="kb"><span>📝 Book a visit</span><span>💼 Services &amp; prices</span><span>📍 Address &amp; contacts</span><span>🌐 Language</span></div>
+</div>
+</body></html>

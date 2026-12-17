@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 1200px; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #f6f8fc; color: #0f1b2d; padding: 80px 90px; }
+  h2 { font-size: 64px; font-weight: 800; letter-spacing: -0.01em; }
+  p.lead { font-size: 32px; color: #4a5a73; margin-top: 14px; }
+  svg { margin-top: 50px; }
+  .box { fill: #fff; stroke: #c9d4e6; stroke-width: 2; }
+  .hl { fill: #e8f3ff; stroke: #3b82f6; stroke-width: 3; }
+  .ai { fill: #ecfdf5; stroke: #10b981; stroke-width: 3; }
+  .t { font-size: 30px; font-weight: 700; fill: #0f1b2d; }
+  .s { font-size: 23px; fill: #4a5a73; }
+  .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#a); }
+</style>
+</head>
+<body>
+  <h2>How it works</h2>
+  <p class="lead">Each message is routed to the right part of the bot; free-form questions go to the AI.</p>
+  <svg width="1420" height="880" viewBox="0 0 1420 880">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+
+    <rect class="box" x="0" y="370" width="230" height="140" rx="20"/>
+    <text class="t" x="115" y="432" text-anchor="middle">Customer</text>
+    <text class="s" x="115" y="470" text-anchor="middle">in Telegram</text>
+
+    <rect class="hl" x="320" y="350" width="270" height="180" rx="20"/>
+    <text class="t" x="455" y="420" text-anchor="middle">aiogram 3</text>
+    <text class="s" x="455" y="458" text-anchor="middle">router + rate limit</text>
+    <text class="s" x="455" y="490" text-anchor="middle">uz / ru / en</text>
+    <path class="arrow" d="M232,440 L316,440"/>
+
+    <rect class="box" x="700" y="20" width="330" height="140" rx="20"/>
+    <text class="t" x="865" y="80" text-anchor="middle">Menu &amp; language</text>
+    <text class="s" x="865" y="118" text-anchor="middle">/start, buttons, cancel</text>
+
+    <rect class="box" x="700" y="230" width="330" height="140" rx="20"/>
+    <text class="t" x="865" y="290" text-anchor="middle">Booking form</text>
+    <text class="s" x="865" y="328" text-anchor="middle">name → phone → request</text>
+
+    <rect class="box" x="700" y="440" width="330" height="140" rx="20"/>
+    <text class="t" x="865" y="500" text-anchor="middle">Admin commands</text>
+    <text class="s" x="865" y="538" text-anchor="middle">/stats, /leads (CSV)</text>
+
+    <rect class="ai" x="700" y="650" width="330" height="160" rx="20"/>
+    <text class="t" x="865" y="715" text-anchor="middle">AI answers</text>
+    <text class="s" x="865" y="753" text-anchor="middle">Claude API, cached</text>
+    <text class="s" x="865" y="785" text-anchor="middle">knowledge-base prompt</text>
+
+    <path class="arrow" d="M592,400 C650,400 640,90 696,90"/>
+    <path class="arrow" d="M592,425 C650,425 640,300 696,300"/>
+    <path class="arrow" d="M592,455 C650,455 640,510 696,510"/>
+    <path class="arrow" d="M592,480 C650,480 640,730 696,730"/>
+
+    <rect class="box" x="1130" y="230" width="270" height="140" rx="20"/>
+    <text class="t" x="1265" y="290" text-anchor="middle">Admins</text>
+    <text class="s" x="1265" y="328" text-anchor="middle">instant lead alert</text>
+    <path class="arrow" d="M1032,300 L1126,300"/>
+
+    <rect class="box" x="1130" y="440" width="270" height="140" rx="20"/>
+    <text class="t" x="1265" y="500" text-anchor="middle">SQLite</text>
+    <text class="s" x="1265" y="538" text-anchor="middle">users, leads, stats</text>
+    <path class="arrow" d="M1032,340 C1090,340 1080,480 1126,480"/>
+    <path class="arrow" d="M1032,510 L1126,510"/>
+
+    <rect class="box" x="1130" y="650" width="270" height="160" rx="20"/>
+    <text class="t" x="1265" y="715" text-anchor="middle">knowledge/</text>
+    <text class="s" x="1265" y="753" text-anchor="middle">prices, services,</text>
+    <text class="s" x="1265" y="785" text-anchor="middle">FAQ (Markdown)</text>
+    <path class="arrow" d="M1126,730 L1034,730"/>
+  </svg>
+</body>
+</html>

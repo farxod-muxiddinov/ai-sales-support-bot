@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+graphify-out/
+tools/tester/tester.env
+tools/tester/*.session
+tools/tester/*.session-journal
+UPWORK_PORTFOLIO.md

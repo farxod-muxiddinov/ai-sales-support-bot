@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 1200px; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: radial-gradient(1200px 800px at 85% 10%, #1d4ed8 0%, transparent 60%),
+                radial-gradient(900px 700px at 0% 100%, #0e7490 0%, transparent 55%),
+                #0b1220;
+    color: #e6edf7;
+    padding: 90px 100px;
+    display: flex; flex-direction: column; gap: 56px;
+  }
+  .tag { display: inline-block; font-size: 26px; letter-spacing: .08em; text-transform: uppercase;
+         color: #7dd3fc; border: 2px solid #38bdf8; border-radius: 40px; padding: 10px 26px; }
+  h1 { font-size: 104px; line-height: 1.02; font-weight: 800; letter-spacing: -0.02em; margin-top: 30px; }
+  h1 span { color: #38bdf8; }
+  .sub { font-size: 40px; color: #b6c4da; margin-top: 26px; max-width: 1250px; line-height: 1.3; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+          border-radius: 26px; padding: 34px 38px; display: flex; gap: 26px; align-items: center; }
+  .ic { font-size: 56px; width: 84px; height: 84px; display: grid; place-items: center;
+        background: rgba(56,189,248,.15); border-radius: 22px; flex: none; }
+  .card b { display: block; font-size: 36px; margin-bottom: 6px; }
+  .card small { font-size: 27px; color: #a9b8cf; line-height: 1.3; }
+  .stack { display: flex; gap: 18px; flex-wrap: wrap; margin-top: auto; }
+  .stack span { font-size: 28px; padding: 12px 26px; border-radius: 14px; background: #111c33;
+                border: 1px solid #27406b; color: #cfe3ff; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="tag">Telegram Bot · AI Integration</div>
+    <h1>AI Customer Support<br>&amp; <span>Booking Bot</span></h1>
+    <p class="sub">Answers customers 24/7 from the company's own information and turns chats into leads for the team.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="ic">🌐</div><div><b>3 languages</b><small>Uzbek, Russian, English</small></div></div>
+    <div class="card"><div class="ic">📚</div><div><b>Grounded answers</b><small>Only from the business's knowledge base</small></div></div>
+    <div class="card"><div class="ic">📝</div><div><b>Booking form</b><small>Leads sent to admins instantly</small></div></div>
+    <div class="card"><div class="ic">📊</div><div><b>Admin tools</b><small>Live stats, Excel export</small></div></div>
+  </div>
+  <div class="stack">
+    <span>Python</span><span>aiogram 3</span><span>Claude API</span><span>SQLite</span><span>Docker</span><span>pytest · 22 tests</span>
+  </div>
+</body>
+</html>

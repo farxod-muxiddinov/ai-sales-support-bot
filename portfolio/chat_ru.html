@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1600px; height: 1200px; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: #0b1220; color: #e6edf7;
+       display: grid; grid-template-columns: 520px 1fr; }
+.side { padding: 90px 60px 80px 90px; display: flex; flex-direction: column; gap: 28px;
+        background: radial-gradient(700px 600px at 0% 0%, #1d4ed8 0%, transparent 70%); }
+.tag { align-self: flex-start; font-size: 22px; letter-spacing: .08em; text-transform: uppercase; color: #7dd3fc;
+       border: 2px solid #38bdf8; border-radius: 30px; padding: 8px 20px; }
+.side h1 { font-size: 62px; line-height: 1.05; font-weight: 800; }
+.side h1 span { color: #38bdf8; }
+.side p { font-size: 28px; line-height: 1.4; color: #b6c4da; }
+.side ul { list-style: none; display: flex; flex-direction: column; gap: 16px; margin-top: 10px; }
+.side li { font-size: 26px; color: #dbe7f7; }
+.side .note { margin-top: auto; font-size: 20px; color: #7d8ca5; }
+.phone { margin: 60px 80px 60px 20px; border-radius: 36px; overflow: hidden; display: flex; flex-direction: column;
+         background: #e6ebee url() ; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.bar { background: #517da2; color: #fff; padding: 22px 30px; display: flex; align-items: center; gap: 18px; }
+.ava { width: 58px; height: 58px; border-radius: 50%; background: #38bdf8; display: grid; place-items: center;
+       font-size: 30px; font-weight: 700; color: #0b1220; }
+.bar b { font-size: 26px; display: block; } .bar small { font-size: 19px; opacity: .85; }
+.chat { flex: 1; padding: 26px 28px; display: flex; flex-direction: column; gap: 14px; justify-content: flex-end;
+        background: #cfd9df; overflow: hidden; }
+.msg { max-width: 80%; padding: 14px 20px; border-radius: 20px; font-size: var(--fs, 22px); line-height: 1.38;
+       white-space: pre-wrap; color: #111; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.in { align-self: flex-start; background: #fff; border-bottom-left-radius: 6px; }
+.out { align-self: flex-end; background: #effdde; border-bottom-right-radius: 6px; }
+.admin { align-self: flex-start; background: #fff7e6; border-left: 5px solid #f59e0b; }
+.kb { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 20px 20px; background: #f1f4f6; }
+.kb span { flex: 1 1 40%; text-align: center; background: #fff; border-radius: 12px; padding: 12px; font-size: 20px;
+           color: #2b5278; box-shadow: 0 1px 1px rgba(0,0,0,.1); }
+</style></head>
+<body style="--fs:19px">
+<div class="side">
+  <div class="tag">Telegram · AI bot</div>
+  <h1>Speaks<br><span>Russian &amp; Uzbek</span></h1>
+  <p>The same assistant answers in Russian, Uzbek and English: customers pick their language.</p>
+  <ul><li>✔ 3 languages, one knowledge base</li><li>✔ Localized buttons and forms</li><li>✔ Natural, short replies</li></ul>
+  <div class="note">Real conversation with the demo bot (fictional clinic). Customer username hidden.</div>
+</div>
+<div class="phone">
+  <div class="bar"><div class="ava">L</div><div><b>Lumo Dental · AI assistant</b><small>Русский</small></div></div>
+  <div class="chat"><div class="msg out">Здравствуйте! Вы лечите детей? Сколько стоит детская пломба?</div>
+<div class="msg in">Здравствуйте! Да, мы лечим детей от 3 лет, у нас есть детский врач и игровая зона. Детская пломба стоит от 250 000 UZS. Окончательную цену определяет врач после осмотра.
+
+Чтобы уточнить стоимость для вашего случая, нажмите «📝 Записаться», и администратор свяжется с вами.</div>
+<div class="msg out">А какие у вас способы оплаты?</div>
+<div class="msg in">Мы принимаем наличные, карты Uzcard, Humo, Visa и Mastercard. Для лечения на сумму свыше 3 000 000 UZS доступна рассрочка.
+
+Если хотите уточнить детали, нажмите «📝 Записаться», и администратор свяжется с вами.</div>
+<div class="msg out">Где вы находитесь и до скольки работаете?</div>
+<div class="msg in">Мы находимся по адресу: 12 Example Street, Ташкент (демо-адрес), рядом с центральным парком, 2-й этаж. Перед зданием есть бесплатная парковка.
+
+Режим работы: понедельник–суббота с 09:00 до 20:00, воскресенье с 10:00 до 16:00.</div></div>
+  <div class="kb"><span>📝 Записаться</span><span>💼 Услуги и цены</span><span>📍 Адрес и контакты</span><span>🌐 Язык</span></div>
+</div>
+</body></html>
