@@ -89,6 +89,11 @@ async def test_database_flow(tmp_path: Path) -> None:
     assert rows[0][0] == "id"
     assert rows[1][2:5] == ["Ali", "+998901234567", "Cleaning, Friday"]
 
+    # Customer text that looks like a formula must not run when the admin opens the CSV in Excel.
+    await db.add_lead(1, "=HYPERLINK(\"x\")", "+998901234567", "@SUM(A1)", "en")
+    rows = list(csv.reader(io.StringIO((await db.leads_csv()).decode("utf-8-sig"))))
+    assert rows[2][2] == "'=HYPERLINK(\"x\")" and rows[2][4] == "'@SUM(A1)"
+
 
 # ---- knowledge & assistant --------------------------------------------------
 

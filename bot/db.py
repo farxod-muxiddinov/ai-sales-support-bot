@@ -11,6 +11,16 @@ import csv
 import io
 import sqlite3
 from dataclasses import dataclass
+
+_FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
+
+
+def _safe_cell(value: object) -> object:
+    """Stop Excel from running customer text as a formula (CSV injection)."""
+    if isinstance(value, str) and value.startswith(_FORMULA_PREFIXES) and not value[1:].isdigit():
+        # A validated phone number like +998901234567 is kept as is.
+        return "'" + value
+    return value
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -122,7 +132,7 @@ class Database:
         buf = io.StringIO()
         writer = csv.writer(buf)
         writer.writerow(["id", "created_at_utc", "name", "phone", "request", "lang", "telegram_user_id"])
-        writer.writerows([tuple(r) for r in rows])
+        writer.writerows([tuple(_safe_cell(v) for v in r) for r in rows])
         # utf-8-sig adds a BOM so Excel opens Cyrillic/Uzbek text correctly.
         return buf.getvalue().encode("utf-8-sig")
 
